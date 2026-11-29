@@ -32,13 +32,13 @@ Similar to Sacred Heart just down the highway (which is technically NOT the Merr
 
 ![An image of the hockey setup at M&T Bank Arena](/images/2026/1121-hockey.jpeg)
 
-The two arenas share a common lobby which has a concession stand and a little viewing area (the campus the arena is in is on top of a hill), and the design of each arena is fairly simple: large concrete walls with various banners, a fairly large set of windows and one-way doors near the lobby, and most of the seats are in a singular bowl (with premium seats above the entrance). Alcohol is not served in the event space, but rather in the arena which is NOT in use at the given time (so for this hockey game, it was in the basketball arena). I took advantage of this to see what , and the biggest difference between the two seems to be that the basketball arena has retractable seats to set up extra baskets for practice - like this:
+The two arenas share a common lobby which has a concession stand and a little viewing area (the campus the arena is in is on top of a hill), and the design of each arena is fairly simple: large concrete walls with various banners, a fairly large set of windows and one-way doors near the lobby, and most of the seats are in a singular bowl (with premium seats above the entrance). Alcohol is not served in the event space, but rather in the arena which is NOT in use at the given time (so for this hockey game, it was in the basketball arena). I took advantage of this to see what differences there were between the two, and the biggest difference seems to be that the basketball arena has retractable seats to set up extra baskets for practice - like this:
 
 ![An image of the basketball setup at M&T Bank Arena](/images/2026/1121-basketball.jpeg)
 
 <figcaption>This image also showcases the windows/exits better, as it was already dark when I took the hockey photo</figcaption>
 
-Given Quinnipiac's status as a college hockey power, it's only natural that someone like me who would want to check them out. However, they're two hours away from both where I am currently AND Boston, so the logistics of trying to go to a game are always tricky (unless I REALLY want to be driving up/down the Merritt Parkway late at night). Thankfully, there are several "midday-ish" games on their schedule (4 PM), so even though "it does get late early out there" during hockey season (i.e. winter), it's not TOO bad (just be wary of towns with speed cameras...). Given that the entire lower bowl was one uniform price ($30 - which isn't too bad for a top team like Quinnipiac), I went back and forth on which seat I wanted before settling on...
+Given Quinnipiac's status as a college hockey power, it's only natural that someone like me who would want to check them out. However, they're two hours away from both where I am currently AND Boston, so the logistics of trying to go to a game are always tricky (unless I REALLY want to be driving up/down the Merritt Parkway late at night). Thankfully, there are several "midday-ish" games on their schedule (4 PM), so even though "it does get late early out there" during hockey season (i.e. winter), it's not TOO bad (just be wary of towns with speed cameras...). Given that the entire seating bowl was one uniform price ($30 - which isn't too bad for a top team like Quinnipiac), I went back and forth on which seat I wanted before settling on...
 
 ![An image of the hockey arena at M&T Bank Arena from the front row](/images/2026/1121-frontrow-quinnipiac.jpeg)
 
@@ -66,11 +66,7 @@ A few random final notes:
 
 1. There are two other Connecticut college hockey schools that I've yet to visit: Yale and UConn. I'd like to eventually visit both of them, but there are various reasons why both are outside of the realm of possibility right now... 
 
-2. Reports went around the internet in the days prior to this game that Ross stores had hockey jerseys available, and I went to THREE of them over the course of the day (one before the game, two after). While one of had a bunch of the "bottom tier" replicas (which I'm very much NOT interested in), the other two had "middle tier" Utah Hockey Club jerseys (i.e. jerseys from the year they moved to Utah and before they were branded as the Mammoth).
-
-### ON DECK
-
-I have a THOUGHT about a thing I want to do next weekend, but it's not set in stone. If it does NOT happen, then there is a very high possibility that this is my last new venue of 2026...
+2. Reports went around the internet in the days prior to this game that Ross stores had hockey jerseys available, and I went to THREE of them over the course of the day (one before the game, two after). While one of had a bunch of the "bottom tier" replicas (which I'm very much NOT interested in), the other two had "middle tier" Utah Hockey Club jerseys (i.e. jerseys from the year they moved to Utah and before they were branded as the Mammoth). For those who need an explanation of the different tiers of jerseys, [I wrote about it here](2026-09-23_nyrangers#merch).
 
 ---
 

@@ -2,6 +2,7 @@
 display: "The List: 2026"
 title: "New venues of 2026"
 subtitle:
+author: "N/A"
 date:
 published: false
 ---
@@ -42,3 +43,4 @@ My original goal for 2026 was to visit [26 new stadiums/venues for sports](2026-
 32. [Walsh Gymnasium - South Orange, NJ](2026-11-06_setonhallbasketball_womens)
 33. [Subaru Park - Chester, PA](2026-11-07_phlunion)
 34. [M&T Bank Arena - Hamden, CT](2026-11-22_quinnipiachockey_mens)
+35. [Schneider Arena - Providence, RI](2026-11-28_providencehockey_womens)
