@@ -13,6 +13,8 @@ const AllPosts = ({ posts }) => {
     const [page, setPage] = useState(1)
     const [oldestFirst, setOldestFirst] = useState(false)
 
+    console.log(published.filter(post => new Date(post.frontmatter.date).getFullYear() === new Date().getFullYear()).length)
+
     useEffect(() => {
         handleResetSelect()
     }, []
@@ -36,6 +38,10 @@ const AllPosts = ({ posts }) => {
     useEffect(() => {
         setPostList(postList.reverse())
     }, [oldestFirst])
+
+    function toggleOldestFirst() {
+        setOldestFirst(!oldestFirst)
+    }
 
     function handleResetSelect() {
         const selectElement = document.getElementById('tag-select')
@@ -66,7 +72,7 @@ const AllPosts = ({ posts }) => {
                     </select>
                 </div>
 
-                {tag ? <button onClick={() => window.location.reload()}>Show All Posts</button> : <button onClick={() => setOldestFirst(!oldestFirst)}>Show {oldestFirst ? "Newest" : "Oldest"} First</button>}
+                {tag ? <button onClick={() => window.location.reload()}>Show All Posts</button> : <button onClick={() => toggleOldestFirst()}>Show {oldestFirst ? "Newest" : "Oldest"} First</button>}
             </div>
             <PostList posts={postList} />
 
