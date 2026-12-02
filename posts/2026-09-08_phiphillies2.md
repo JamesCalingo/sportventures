@@ -60,7 +60,7 @@ This game ended up being a pitchers' duel - a game where the pitchers for both t
 
 That Schwarbomb ended up being enough for Phillies starter Jesús Luzardo, who was absolutely dominant - pitching a complete game shutout (i.e. he was the only Phillies pitcher and gave up zero runs). In the modern era of MLB where pitchers are HEAVILY regulated (i.e. they're pulled after like 70 pitches and/or four innings), it's INSANELY rare for a starting pitcher to even be allowed close to finishing the game by himself - and it seems the crowd knew it as well, as the place LIT UP when he came out to pitch the ninth inning.
 
-With this game in the books, I (am pretty sure1) I have teams remaining that I haven't marked as having seen yet[^4]:
+With this game in the books, I have these teams remaining that I haven't marked as having seen yet[^4]:
 
 - Colorado Rockies
 - Chicago Cubs
