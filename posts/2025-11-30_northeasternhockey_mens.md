@@ -10,7 +10,6 @@ pinned: false
 tags:
   [
     "Hockey",
-    
     "College Sports",
     "College Hockey",
     "Hockey East",
