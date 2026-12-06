@@ -24,7 +24,7 @@ badge: "badges/firstvisit.png"
 related:
   [
     { title: "Lehigh Valley Phantoms", link: "2025-10-06_lhvphantoms" },
-    # { title: "Lehigh Valley Spirits", link: "2026-12-06_lhvspirits" },
+    { title: "Lehigh Valley Spirits", link: "2026-12-06_lhvspirits" },
     { title: "Philadelphia Flyers", link: "2026-10-24_phiflyers" },
   ]
 ---

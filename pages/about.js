@@ -4,7 +4,7 @@ import Layout from "../components/Layout"
 function About() {
 
     return <Layout pageTitle={"About this site - Sportventures"}>
-        <main>
+        <main style={{ margin: "0 30px" }}>
 
             <p>I'm originally from the Greater Boston area, moved to New Jersey when I was 9, and have been here ever since (though I did spend two years in Boston as an adult).</p>
 
@@ -28,26 +28,38 @@ function About() {
 
                 <p>Each badge represents a different milestone:</p>
 
-                <ul style={{ listStyleType: "none" }}>
+                <table>
 
-                    <li className="badge-list">
-                        <img className="badge" src="badges/firstvisit.png" alt='A badge that says /"FIRST VISIT /"' /><br />
-                        The first time I've visited the place
-                    </li>
+                    <tr className="badge-list">
+                        <td>
+                            <img className="badge" src="badges/firstvisit.png" alt='A badge that says /"FIRST VISIT /"' /><br />
+                        </td>
+                        <td>
+                            The first time I've visited the place
+                        </td>
+                    </tr>
 
-                    <li className="badge-list">
-                        <img className="badge" src="badges/newteam.png" alt='A badge that says "NEW TEAM"' /><br />
-                        I've been to the stadium in the past, but I haven't seen the team before
-                    </li>
+                    <tr className="badge-list">
+                        <td>
+                            <img className="badge" src="badges/newteam.png" alt='A badge that says "NEW TEAM"' /><br />
+                        </td>
+                        <td>
+                            I've been to the stadium in the past, but I haven't seen the team before
+                        </td>
+                    </tr>
 
-                    <li className="badge-list">
-                        <img className="badge" src="/badges/newtoblog.png" alt='A badge that says "NEW TO BLOG"' /><br />
-I've been to the stadium AND seen the team, but never posted about it until now
-                    </li>
+                    <tr className="badge-list">
+                        <td>
+                            <img className="badge" src="/badges/newtoblog.png" alt='A badge that says "NEW TO BLOG"' /><br />
+                        </td>
+                        <td>
+                            I've been to the stadium AND seen the team, but never posted about it until now
+                        </td>
+                    </tr>
 
-                </ul>
+                   
 
-                <p>Not every post on this blog will have a badge, and I started this at the beginning of 2026, so any posts prior to that won't have badges (though I did consider adding them retroactively).</p>
+                </table>
 
             </div>
 
