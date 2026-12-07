@@ -73,7 +73,7 @@ The team store is named "Isles Lab"; I have no clue what the "Lab" part is for, 
 
 Unlike just about every other pro level arena I've talked about on this blog (save for [Philly](2026-10-24_phiflyers#merch)), the store is only open for games, and for good reason: its only entrances are on the concourse as it's on concourse level, and unlike Madison Square Garden where the "main store" is (arguably) inside the arena but there's a booth in the lobby, no such thing exists here.
 
-Another table on the main concourse sold something that's been surprisingly absent from these NHL posts/games as of late: warm up pucks (that aren't blank)! Unlike [Washington](2026-10-12_wshcapitals#merch), I've heard that these are a flat price no matter the opponent (and that price is WAY lower than the Caps game I went to), but they reduced it even further for the kids at this game (again, there were A LOT of them).
+In addition to the team store (and two booths on the upper concourse), a table on the main concourse sold something that's been surprisingly absent from these NHL posts/games as of late: warm up pucks (that aren't blank)! Unlike [Washington](2026-10-12_wshcapitals#merch), I've heard that these are a flat price no matter the opponent (and that price is WAY lower than the Caps game I went to), but they reduced it even further for the kids at this game (again, there were A LOT of them).
 
 ![An image of a warm up puck](/images/2026/1207-nyicol.jpeg)
 
