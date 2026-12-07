@@ -44,4 +44,4 @@ My original goal for 2026 was to visit [26 new stadiums/venues for sports](2026-
 33. [Subaru Park - Chester, PA](2026-11-07_phlunion)
 34. [M&T Bank Arena - Hamden, CT](2026-11-22_quinnipiachockey_mens)
 35. [Schneider Arena - Providence, RI](2026-11-29_providencehockey_womens)
-<!-- 36. [UBS Arena - Elmont, NY](2026-12-08_nyislanders) -->
+36. [UBS Arena - Elmont, NY](2026-12-08_nyislanders)

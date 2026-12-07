@@ -1,7 +1,7 @@
 ---
 display: "Bridgeport Islanders"
 title: "Bridgeport Islanders (American Hockey League) @ Total Mortgage Arena (Bridgeport, CT)"
-subtitle: "I visit the Bridgeport Islanders for the first (and very possibly only) time"
+subtitle: "I visit the Bridgeport Islanders for the first (and only) time"
 author: "James Calingo"
 date: 11 January 2026
 publishDate: 12 January 2026
@@ -20,6 +20,12 @@ tags:
     "New in 2026",
   ]
 badge: "badges/firstvisit.png"
+background: ""
+related:
+  [
+    { title: "Bridgeport Islanders", link: "2026-01-12_bptislanders" },
+    { title: "New York Islanders", link: "2026-12-07_nyislanders" },
+  ]
 ---
 
 ### _[2026: New Venue #1](2026newvenuelist)_

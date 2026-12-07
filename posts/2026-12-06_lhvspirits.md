@@ -1,5 +1,5 @@
 ---
-display: "Spirit Soccerween"
+display: "Spirit Soccer-ween-mas"
 title: "Lehigh Valley Spirits (Major Arena Soccer Leauge) @ PPL Center (Allentown, PA)"
 subtitle: "Indoor soccer with a new spirit"
 author: "James Calingo"
@@ -48,12 +48,6 @@ I found out about the Spirits name the same day as their expansion draft, and in
 One thing worth noting, however, is that since my visit back in 2025, a "full retail store" has opened at PPL Center! It's in a bit of an "odd" location as it has street access (for non-game days) and, as such, is far removed from the arena bowl/concourse, but it's surprisingly big (at least for an AHL team) and features a "mezzanine level". I must note that they had soccer balls for sale, but while a kiosk on the main concourse (which WAS the main store when I first visited) had soccer balls with the team's logo on them, oddly...the only soccer balls available at the main store were plain soccer balls from the company that makes the MASL's jerseys/training wear (and, it should be noted, does NOT make the league's game balls). I must note, however, that after each goal, the goal scorer would sign one of these logoless soccer balls and throw it into the crowd; I have no idea how many teams do this, but one of them is the team the Spirits got their goalkeeper from in the expansion draft (the Milwaukee Wave).
 
 However, I did hear that there may be a reason the team had mainly "blank" soccer balls - as well as a compelling reason for me to catch another game in the future...
-
----
-
-### ON DECK
-
-Something I thought I'd be doing next year - but I've moved it up to next week.
 
 ---
 
