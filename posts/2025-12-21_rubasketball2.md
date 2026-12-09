@@ -32,6 +32,10 @@ related:
       link: "2026-03-29_rutgers_batandball",
     },
     { title: "Rutgers Football", link: 2026-09-04_rutgersfootball },
+    {
+      title: "Rutgers Women's Basketball 2026",
+      link: "2026-12-09_rubasketball_womens2",
+    },
   ]
 ---
 
