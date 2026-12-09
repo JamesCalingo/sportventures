@@ -1,5 +1,5 @@
 ---
-display: "Strong Island"
+display: "Hockey Day on Long Island"
 title: "New York Islanders (National Hockey League) @ UBS Arena (Elmont, NY)"
 subtitle: "An unusual opportunity to see one of the NHL's most unique franchises"
 author: "James Calingo"
@@ -89,11 +89,7 @@ A few other notes:
 
 ---
 
-One last note: UBS Arena is only the second arena I've been to where I can remember them specifically NOT using Zamboni ice resurfacers - they have Olympias. For those who don't know, Zamboni (and its design) are trademarked, and in case you were wondering how to tell the difference: the Olympia has a rounded front whereas a Zamboni is more boxy.
-
-### ON DECK
-
-An old rivalry is renewed.
+One last note: UBS Arena is only the second arena I've been to where I can remember them specifically NOT using Zamboni ice resurfacers - they have Olympias. For those who don't know, Zamboni (and its design) are trademarked, and in case you were wondering how to tell the difference: the Olympia has a rounded front whereas a Zamboni is more square.
 
 ---
 
@@ -109,6 +105,6 @@ An old rivalry is renewed.
 
 [^6]: If a hockey game is tied after regulation AND overtime, it goes to a shootout where players from each team takes a series of what are essentially penalty shots; in the United States and Canada, both teams get three shooters, while in international competitions, each team has five shooters (similar to soccer). In both cases, if the shootout is tied after "regulation", it continues until one team scores and the other doesn't.
 
-[^7]: Speaking of MLB, the dreaded announcement of the [lockout](2026-05-02_1994ws) happened while I was at the Devils game; I saw part of it on a TV in the team store.
+[^7]: Speaking of MLB, the dreaded announcement of the [lockout](2026-05-02_1994ws) happened while I was at the Devils game; I saw part of it on a TV in the team store. However, said lockout does not affect the MLB store in Midtown Manhattan (which I went to AFTER I originally published this), where jerseys featuring the now-locked out players were prominently displayed...
 
 [^8]: All 32 jerseys were unveiled in November (i.e. after I saw the Rangers, Capitals, and Flyers), but in case anyone was randomly curious: the Capitals jersey is based on their 90s colors, the Flyers on the Liberty Bell, and the Rangers...have a cool captain's patch.
