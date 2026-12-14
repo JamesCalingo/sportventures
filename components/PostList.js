@@ -1,6 +1,7 @@
 import GridItem from "./GridItem"
 import NewestListItem from "./NewestListItem"
 
+
 function PostList(props) {
     const { posts, newest } = props
 
@@ -12,7 +13,7 @@ function PostList(props) {
         <div id={id}>
 
             {posts
-                //TODO: paginate this list
+                //TODO: paginate this list - virtualization
                 .map((post, index) => {
                     const { frontmatter, slug } = post
                     const { display, date, publishDate, title, subtitle, pinned, background } = frontmatter

@@ -4,7 +4,7 @@ title: "New York Islanders (National Hockey League) @ UBS Arena (Elmont, NY)"
 subtitle: "An unusual opportunity to see one of the NHL's most unique franchises"
 author: "James Calingo"
 date: 7 December 2026
-publishDate: 8 December 2026
+publishDate: 7 December 2026
 published: true
 pinned: false
 tags:
