@@ -24,7 +24,7 @@ const Index = () => {
       <div className="section-header">
         <span>RECENT POSTS</span>
       </div>
-      <PostList newest posts={recents.slice(1)} />
+      <PostList newest posts={recents} />
       <div className="section-header">
         <Link href="/allposts">See All Posts</Link>
       </div>
