@@ -34,7 +34,7 @@ const AllPosts = () => {
         <Layout pageTitle="All Posts - Sportventures">
 
             <div className="section-header">
-                <span>THE ARCHIVES</span>
+                <span>ALL POSTS</span>
             </div>
             <div className="controls">
                 {/* <div id="tag-filter">
