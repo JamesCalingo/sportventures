@@ -1,18 +1,17 @@
-import Link from "next/link"
 import { displayDate } from "../utils/utils.js"
 
-function GridItem(props) {
+function ArchiveListItem(props) {
     const { slug, display, publishDate, date, subtitle } = props
     
-    return <div className="list-post">
+    return <li className="list-post">
         <div className="list-post-text">
-        <a href={`/${slug}`}>
+        <a href={`/${slug}`} target="_blank" rel="noopener noreferrer">
             <h2>{display}</h2>
             <p>{subtitle}</p>
         </a>
         <em>{displayDate(publishDate, date)}</em>
         </div>
-    </div>
+    </li>
 }
 
-export default GridItem
+export default ArchiveListItem

@@ -1,93 +1,41 @@
-import { posts } from "../posts"
 import PostList from "../components/PostList"
 import Layout from "../components/Layout"
-import { useEffect, useState } from "react"
-import { tags } from "../utils/utils"
+import { useState } from "react"
+import { numberOfPosts, initialPosts, displayMorePosts } from "../utils/utils"
+import Link from "next/link"
 
-const AllPosts = ({ posts }) => {
-    const published = posts.filter((post) => post.frontmatter.published === true)
-    console.log(published[0].frontmatter)
+const AllPosts = () => {
 
-    const [postList, setPostList] = useState(published)
-    const [tag, setTag] = useState('')
-    const [page, setPage] = useState(1)
-    const [oldestFirst, setOldestFirst] = useState(false)
+    const [postList, setPostList] = useState(initialPosts)
 
-    console.log(published.filter(post => new Date(post.frontmatter.date).getFullYear() === new Date().getFullYear()).length)
-
-    useEffect(() => {
-        handleResetSelect()
-    }, []
-    )
-
-    useEffect(() => {
-        console.log("POSTLIST CHANGED")
-    }, [postList]
-    )
-
-    useEffect(() => {
-        if (tag) {
-            console.log(postList[0])
-            const filtered = published.filter(post => post.frontmatter.tags && post.frontmatter.tags.includes(tag))
-            setPostList(filtered)
-        } else {
-            setPostList(published)
-        }
-    }, [tag])
-
-    useEffect(() => {
-        setPostList(postList.reverse())
-    }, [oldestFirst])
-
-    function toggleOldestFirst() {
-        setOldestFirst(!oldestFirst)
-    }
-
-    function handleResetSelect() {
-        const selectElement = document.getElementById('tag-select')
-        selectElement.selectedIndex = 0
-        setTag('')
-        if (oldestFirst) {
-            setPostList(published.reverse())
-        }
+    function updatePostList() {
+        const updated = displayMorePosts(postList)
+        setPostList(updated)
     }
 
     return (
         <Layout pageTitle="All Posts - Sportventures">
 
             <div className="section-header">
-                <span>THE ARCHIVES</span>
+                <span>All Posts</span>
             </div>
             <div className="controls">
-                <div id="tag-filter">
-                    <label htmlFor="tag-select">Filter by: </label>
-                    <select id="tag-select" defaultValue={""} onChange={(e) => {
-                        const selectedTag = e.target.value
-                        setTag(selectedTag)
-                    }}>
-                        <option value="" disabled>All Posts</option>
-                        {tags.map((tag) => (
-                            <option key={tag} value={tag}>{tag}</option>
-                        ))}
-                    </select>
-                </div>
-
-                {tag ? <button onClick={() => window.location.reload()}>Show All Posts</button> : <button onClick={() => toggleOldestFirst()}>Show {oldestFirst ? "Newest" : "Oldest"} First</button>}
+                <Link href="/postsbytag"><button>Search by Tag</button></Link>
             </div>
+
             <PostList posts={postList} />
 
+            <div className="controls">
+                {postList.length !== numberOfPosts ?
+                    <button onClick={() => updatePostList()}>Load More Posts</button> :
+                    <div style={{ width: '100%' }}>
+                        <hr />
+                        <h2 style={{ textAlign: 'center' }}>End of list</h2>
+                    </div>
+                }
+            </div>
         </Layout>
     )
-}
-
-export async function getStaticProps() {
-    const postsData = posts()
-
-    return {
-        props: {
-            posts: postsData,
-        },
-    }
 }
 
 export default AllPosts
