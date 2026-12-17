@@ -5,7 +5,7 @@ import NewestListItem from "./NewestListItem"
 function PostList(props) {
     const { posts, newest } = props
 
-    if (!posts || !posts.length) return <p>Nothing to see here...</p>
+    if (!posts || !posts.length) return <h2 style={{ textAlign: 'center' }}>Nothing to see here...for now.</h2>
 
     const id = newest ? "newest-list" : "archive-list"
 

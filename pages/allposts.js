@@ -1,75 +1,38 @@
 import PostList from "../components/PostList"
 import Layout from "../components/Layout"
-import { useEffect, useState } from "react"
-import { numberOfPosts, initialPosts, tags, displayMorePosts } from "../utils/utils"
+import { useState } from "react"
+import { numberOfPosts, initialPosts, displayMorePosts } from "../utils/utils"
+import Link from "next/link"
 
 const AllPosts = () => {
 
     const [postList, setPostList] = useState(initialPosts)
-    const [tag, setTag] = useState('')
-    const [oldestFirst, setOldestFirst] = useState(false)
-
-    useEffect(() => {
-        console.log(postList)
-    }, [postList]
-    )
-
-    // useEffect(() => {
-    //     if (tag) {
-    //         console.log(postList[0])
-    //         const filtered = initialPosts.filter(post => post.frontmatter.tags && post.frontmatter.tags.includes(tag))
-    //         setPostList(filtered)
-    //     } else {
-    //         setPostList(initialPosts)
-    //     }
-    // }, [tag])
 
     function updatePostList() {
         const updated = displayMorePosts(postList)
         setPostList(updated)
-        }
-    
+    }
 
     return (
         <Layout pageTitle="All Posts - Sportventures">
 
             <div className="section-header">
-                <span>ALL POSTS</span>
+                <span>All Posts</span>
             </div>
             <div className="controls">
-                {/* <div id="tag-filter">
-                    <label htmlFor="tag-select">Filter by: </label>
-                    <select id="tag-select" defaultValue={""} onChange={(e) => {
-                        const selectedTag = e.target.value
-                        setTag(selectedTag)
-                    }}>
-                        <option value="" disabled>All Posts</option>
-                        {tags.map((tag) => (
-                            <option key={tag} value={tag}>{tag}</option>
-                        ))}
-                    </select>
-                </div> */}
-
+                <Link href="/postsbytag"><button>Search by Tag</button></Link>
             </div>
+
             <PostList posts={postList} />
 
             <div className="controls">
-                {/* <div id="tag-filter">
-                    <label htmlFor="tag-select">Filter by: </label>
-                    <select id="tag-select" defaultValue={""} onChange={(e) => {
-                        const selectedTag = e.target.value
-                        setTag(selectedTag)
-                    }}>
-                        <option value="" disabled>All Posts</option>
-                        {tags.map((tag) => (
-                            <option key={tag} value={tag}>{tag}</option>
-                        ))}
-                    </select>
-                </div> */ }
-
-      {          postList.length !== numberOfPosts && 
-                <button onClick={() => updatePostList()}>Load More Posts</button> 
-            }
+                {postList.length !== numberOfPosts ?
+                    <button onClick={() => updatePostList()}>Load More Posts</button> :
+                    <div style={{ width: '100%' }}>
+                        <hr />
+                        <h2 style={{ textAlign: 'center' }}>End of list</h2>
+                    </div>
+                }
             </div>
         </Layout>
     )

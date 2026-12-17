@@ -7,7 +7,18 @@ date: 8 December 2026
 publishDate: 9 December 2026
 published: true
 pinned: false
-tags: []
+tags:
+  [
+    "Basketball",
+    "College Sports",
+    "College Basketball",
+    "Big Ten",
+    "Rutgers University",
+    "New Jersey",
+    "Indoor Sports",
+    "Women's Sports",
+    "Repeat Visit",
+  ]
 badge:
 background: "images/2026/1208-shurut.jpeg"
 related:
