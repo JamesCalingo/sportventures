@@ -72,4 +72,4 @@ I have some thoughts about the year that was and how I intend on continuing forw
 
 [^1]: It’s also worth noting that the team had an in-conference home game prior to the Winter Village which they (also) lost - so the team won exactly ZERO conference home games.
 
-[^2]: As a reminder, I saw the Rutgers women's basketball three times last year: twice at home, and the third game was at [Princeton](2025-12-11_princetonbasketball).
+[^2]: As a reminder, I saw the Rutgers women's basketball three times last year: twice at home, and one other time at [Princeton](2025-12-11_princetonbasketball).

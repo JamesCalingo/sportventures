@@ -3,7 +3,6 @@ import Link from "next/link"
 
 function Layout({ children, pageTitle }) {
 
-  const nonBlogPosts = ["Sportventures", "About this site - Sportventures", "All Posts - Sportventures", "404 - Sportventures", "500 - Sportventures"]
   return (
     <>
       <Head>
@@ -24,7 +23,7 @@ function Layout({ children, pageTitle }) {
           <div className="links">
             {pageTitle !== "About this site - Sportventures" && <Link href={"/about"}>About this site</Link>}
             {pageTitle !== "Sportventures" && <Link href={"/"}>Back to home</Link>}
-            {pageTitle !== "All Posts - Sportventures" && <Link href="/allposts">All Posts</Link>}
+            {pageTitle !== "Sportventures" || pageTitle !== "All Posts - Sportventures" || pageTitle !== "Posts by Tag - Sportventures" && <Link href="/allposts">All Posts</Link>}
             {<a href="mailto:contact@sportventures.blog">Contact</a>}
           </div>
 

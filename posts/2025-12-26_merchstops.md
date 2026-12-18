@@ -13,7 +13,6 @@ tags:
     "Hockey",
     "Indoor Sports",
     "Outdoor Sports",
-    "Non-Game",
     "Other Content",
   ]
 ---
@@ -123,7 +122,7 @@ On some level, the Mets SHOULDN'T be in this section, as I didn’t get to see t
 
 ### BARCLAYS CENTER (BROOKLYN, NY) - NEW YORK LIBERTY AND BROOKLYN NETS
 
-Barclays Center is the home of two basketball teams in two different leagues (the Brooklyn Nets of the NBA and the New York Liberty of the WNBA)[^4]. When I went (prior to [a Brooklyn Cyclones game](2025-09-01_bkncyclones2)), the store was primarily focused on the Liberty, so I'll focus on them first; they're one of the founding members of the WNBA, but didn't win their first championship until 2024 (though they won the WNBA's version of the NBA Cup in 2023). As for the Nets, I have only one thing to say:
+Barclays Center is the home of two basketball teams in two different leagues (the Brooklyn Nets of the NBA and the New York Liberty of the WNBA)[^4]. When I went (prior to [a Brooklyn Cyclones game](2025-09-01_bkcyclones2)), the store was primarily focused on the Liberty, so I'll focus on them first; they're one of the founding members of the WNBA, but didn't win their first championship until 2024 (though they won the WNBA's version of the NBA Cup in 2023). As for the Nets, I have only one thing to say:
 
 Thank you for thinking declining superstars were what you needed to beat the Heatles.
 

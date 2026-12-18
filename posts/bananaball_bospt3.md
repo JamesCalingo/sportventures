@@ -3,7 +3,8 @@ display: ""
 title: "Banana Ball Part 3"
 subtitle: "A grand day out at the ol' ballpark"
 author: "James Calingo"
-date:
+date: 6 July 2025
+publishDate: 23 August 2025
 published: false
 pinned: false
 tags:

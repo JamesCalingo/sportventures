@@ -23,10 +23,10 @@ tags:
 badge: "badges/newteam.png"
 related:
   [
-    { title: "Brooklyn Cyclones", link: "2025-08-09_bkncyclones" },
-    { title: "Brooklyn Cyclones 2025 2", link: "2025-09-01_bkncyclones2" },
+    { title: "Brooklyn Cyclones", link: "2025-08-09_bkcyclones" },
+    { title: "Brooklyn Cyclones 2025 2", link: "2025-09-01_bkcyclones2" },
     { title: "Brooklyn FC", link: "2025-11-09_bkfc_womens" },
-    { title: "Brooklyn Cyclones 2026", link: "2026-06-26_bkncyclones3" },
+    { title: "Brooklyn Cyclones 2026", link: "2026-06-26_bkcyclones3" },
   ]
 ---
 
@@ -36,9 +36,9 @@ Unfortunately, it seems as if people don’t know that the club exists or aren�
 
 Speaking of Gotham, there's another factor that may be hindering Brooklyn FC: The USL Super League itself. The Super League was established by the United Soccer League in 2021 as a top level division for women’s soccer, and played its first season in 2024. I don't believe it's "competing" with the more established NWSL, however: the Super League features ZERO players who have played with the U.S. Women's National Team, and many of its teams have players on loan from the NWSL[^2] - but none going the other way. Also, unlike other professional soccer leagues in the United States, the Super League follows the “standard” football/soccer calendar of August-May; thanks to Northeastern winters and their tendency to be WAY TOO COLD, Brooklyn FC has ZERO home games from December-March while the league continues on (two other teams share this schedule quirk)[^3].
 
-The backstory for this trip can be found [here](2025-09-01_bkncyclones2), but long story short: I wanted to come here back in August when a ticket plus jersey package was available, but was prevented from going to that game and ended up pivoting to a Cyclones game. I then looked at a date at the end of September, but prior plans made that date difficult, and then I felt November (i.e. now) would be the best time for this trip (largely due to a 3 PM start time; all of Brooklyn's October games started at 6 PM[^4]).
+The backstory for this trip can be found [here](2025-09-01_bkcyclones2), but long story short: I wanted to come here back in August when a ticket plus jersey package was available, but was prevented from going to that game and ended up pivoting to a Cyclones game. I then looked at a date at the end of September, but prior plans made that date difficult, and then I felt November (i.e. now) would be the best time for this trip (largely due to a 3 PM start time; all of Brooklyn's October games started at 6 PM[^4]).
 
-Much like the MLW post, I won’t get into details on Maimonides Park as anything I would’ve said here has been said [the first time I was here](2025-08-09_bkncyclones) (this game being my THIRD visit). However, I do have to mention that similar to [Yankee Stadium](2025-08-13_nycfc), the soccer layout here is kinda strange. Like Yankee Stadium, the soccer field here does not cross the pitcher’s mound (as confirmed by seeing traces of the soccer field’s lines during the second Cyclones game I went to). Here, however, the field is set with one goal line along the third base side, so given that there are zero outfield seats...no one has a good sideline view; home plate is kinda far from the field, and the first base side, while “better”, isn’t great as it’s not flush with the field (though it is kinda interesting).
+Much like the MLW post, I won’t get into details on Maimonides Park as anything I would’ve said here has been said [the first time I was here](2025-08-09_bkcyclones) (this game being my THIRD visit). However, I do have to mention that similar to [Yankee Stadium](2025-08-13_nycfc), the soccer layout here is kinda strange. Like Yankee Stadium, the soccer field here does not cross the pitcher’s mound (as confirmed by seeing traces of the soccer field’s lines during the second Cyclones game I went to). Here, however, the field is set with one goal line along the third base side, so given that there are zero outfield seats...no one has a good sideline view; home plate is kinda far from the field, and the first base side, while “better”, isn’t great as it’s not flush with the field (though it is kinda interesting).
 
 ![A photo of the field at Maimonides Park set up for soccer from behind home plate. It is meant to showcases how poor the view of the soccer is from these seats](/images/2025/ueckerseats.jpeg)
 
@@ -56,7 +56,7 @@ The original match I wanted to go to saw Brooklyn defeat the league's defending 
 
 I’ve already mentioned pretty much everything worth noting about the store here during the prior posts about this place, but in case anyone forgot: the Maimonides Park team store is a two-level store with various items on both levels. During my first visit, a small selection of Brooklyn FC merch was available, but nothing was available during the second visit.
 
-At this game, merch was sold on the upper level of the store; a "mobile hat display" - which had a bunch of Cyclones and [some rather interesting non-Cyclones hats](2025-09-01_bkncyclones2#hats) - blocked access to the lower level. Despite there being a rather wide display of shirts and such available, there were only a few jerseys (leftovers from last season) - and all of them were quite small. I ended up only getting a scarf, and it seemed like they had very few of THOSE in stock. However, one other thing I thought about getting but ended up not: a shirt/hat commemorating the 2025 South Atlantic League champion Brooklyn Cyclones!
+At this game, merch was sold on the upper level of the store; a "mobile hat display" - which had a bunch of Cyclones and [some rather interesting non-Cyclones hats](2025-09-01_bkcyclones2#hats) - blocked access to the lower level. Despite there being a rather wide display of shirts and such available, there were only a few jerseys (leftovers from last season) - and all of them were quite small. I ended up only getting a scarf, and it seemed like they had very few of THOSE in stock. However, one other thing I thought about getting but ended up not: a shirt/hat commemorating the 2025 South Atlantic League champion Brooklyn Cyclones!
 
 One other note: when my original plan to get the ticket/jersey deal fell through, I ended up just getting a jersey from their online store (as it was half off); I was only able to get an away jersey as they had run out of home jerseys in my size (again, they were selling only the OLD home and away jerseys at the match). It was later announced that several games over the course of 2025 would also receive ticket/jersey packages, and while several of the other packages featured interesting jerseys, this one came with a "replica home jersey" - another reason it became the date I chose to go see the team.
 

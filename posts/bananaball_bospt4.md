@@ -3,7 +3,8 @@ display: ""
 title: "Banana Ball Conclusions"
 subtitle: "My personal thoughts on Banana Ball"
 author: "James Calingo"
-date:
+date: 
+publishDate: 23 August 2025
 published: false
 pinned: false
 tags:

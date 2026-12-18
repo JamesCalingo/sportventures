@@ -64,6 +64,7 @@ function Post({ frontmatter, body, slug }) {
           </div>}
 
         </div>
+      {frontmatter.publishDate && <em>DISCLAIMER: Information in this post is accurate as of {new Date(frontmatter.publishDate).toLocaleDateString()}.</em>}
       </div>
     </Layout >
   )

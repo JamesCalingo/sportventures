@@ -10,32 +10,27 @@ const PostsByTag = () => {
     const [tag, setTag] = useState('')
 
     useEffect(() => {
-        console.log(postList)
+        console.log(postList.length)
     }, [postList]
     )
 
     useEffect(() => {
-        if (tag) {
-            console.log(tag)
-            setPostList(displayTaggedPosts(tag))
-        }
-
+        setPostList(displayTaggedPosts(tag))
     }, [tag])
 
     return (
         <Layout pageTitle="Posts by Tag - Sportventures">
-         
 
             <div className="section-header">
-                <span>Posts by Tag</span>
+                <span>Filter by Tag</span>
             </div>
-               <div className="controls">
+            <div className="controls">
                 <Link href="/allposts"><button>See All Posts</button></Link>
             </div>
             <div className="controls">
                 <div id="tag-filter">
                     <p><em>NOTE: Only tags that are used more than once will be shown here.</em></p>
-                    <label htmlFor="tag-select">Tag: </label>
+                    {/* <label htmlFor="tag-select">Tag: </label> */}
                     <select id="tag-select" defaultValue={""} onChange={(e) => {
                         const selectedTag = e.target.value
                         setTag(selectedTag)
@@ -47,6 +42,11 @@ const PostsByTag = () => {
                     </select>
                 </div>
             </div>
+
+            {tag && <div className="section-header">
+                <span>Posts Tagged "{tag}"</span>
+            </div>
+            }
 
             <PostList posts={postList} />
 

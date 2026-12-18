@@ -5,7 +5,7 @@ function ArchiveListItem(props) {
     
     return <li className="list-post">
         <div className="list-post-text">
-        <a href={`/${slug}`} target="_blank" rel="noopener noreferrer">
+        <a href={`/${slug}`} >
             <h2>{display}</h2>
             <p>{subtitle}</p>
         </a>

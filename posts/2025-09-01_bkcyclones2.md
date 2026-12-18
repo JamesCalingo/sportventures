@@ -23,16 +23,16 @@ tags:
 badge: "badges/blank.png"
 related:
   [
-    { title: "Brooklyn Cyclones 1", link: "2025-08-09_bkncyclones" },
+    { title: "Brooklyn Cyclones 1", link: "2025-08-09_bkcyclones" },
     { title: "Brooklyn FC", link: "2025-11-09_bkfc_womens" },
-    { title: "Brooklyn Cyclones 2026", link: "2026-06-26_bkncyclones3" },
+    { title: "Brooklyn Cyclones 2026", link: "2026-06-26_bkcyclones3" },
     {title: "New York Mets", link: "2026-05-01_nymets"}
   ]
 ---
 
 In prior years of my sports adventures (i.e. when I was living in Massachusetts), there were often several teams that I’d go and see multiple times a year (y'know, like Cape League teams since they're pretty close to each other). However, since I came back to Jersey, I haven’t been able to do that as much. Truth be told, I wasn’t sure if this year wasn’t going to feature any repeat visits to see certain teams again (outside of my two visits to Staten Island for two different events); I thought about several teams I wanted to return to, but never made any of those trips. Part of it is that the (increased) distance from where I live to a lot of these stadiums makes these trips difficult, but another part of that is due to the costs of tickets being more expensive than they used to be. Case in point: there's a recent article about how <a href = "https://www.baseballamerica.com/stories/milb-projected-to-draw-under-30-million-fans-for-first-time-in-decades/" target="blank">MiLB is expected to draw its lowest attendance in decades</a>, and a lot of fans are blaming rising costs for that. However, I was finally able to “follow through” with one of these "repeat visit plans" right at the end of the Minor League Baseball season.
 
-I’ve already talked about the Brooklyn Cyclones and Maimonides Park, as [I went to a game back at the end of April](2025-08-09_bkncyclones). The story of THIS game starts that day at the team store: back then, I was only interested in one particular hat (the one with a white and red “Bc” logo that, for most of the Cyclones' history, was their “main” hat[^1]). I did see some other hats that I was mildly interested in, but wasn’t really sure if I wanted (they were variations of the “Bc” logo); over time, however, I realized that I wanted to take another look at said hats, so I began to think about making a New York City trip to visit the Maimonides Park team store again. Unfortunately, there were two major issues complicating things:
+I’ve already talked about the Brooklyn Cyclones and Maimonides Park, as [I went to a game back at the end of April](2025-08-09_bkcyclones). The story of THIS game starts that day at the team store: back then, I was only interested in one particular hat (the one with a white and red “Bc” logo that, for most of the Cyclones' history, was their “main” hat[^1]). I did see some other hats that I was mildly interested in, but wasn’t really sure if I wanted (they were variations of the “Bc” logo); over time, however, I realized that I wanted to take another look at said hats, so I began to think about making a New York City trip to visit the Maimonides Park team store again. Unfortunately, there were two major issues complicating things:
 
 1. Coney Island is FAR from a lot of the rest of New York City. There is subway access, but it’s a LONG trip from Midtown Manhattan (which is where I’d likely be coming from).
 2. As part of my “preparations” to see the Cyclones, I actually called the Cyclones team store because I thought about going to the store BEFORE the game[^2]. Said call left me under the impression that the team store was not intended to be open outside of events, and between me finding the BlueClaws team store closed on a random visit PLUS a banner on the Cyclones’ online store basically saying “if you want to do in-store pickup, you need to call us”, I wasn’t hopeful...
