@@ -23,7 +23,7 @@ tags:
 badge: "badges/firstvisit.png"
 related:
   [
-    { title: "Cosmic Baseball", link: "2026-05-15_cosmicbaseball" },
+    { title: "Cosmic Baseball", link: "2026-05-15_cosmicbaseball_lv" },
     { title: "Philadelphia Phillies", link: "2026-06-08_phiphillies" },
     { title: "Philadelphia Phillies 2", link: "2026-09-08_phiphillies2" },
   ]

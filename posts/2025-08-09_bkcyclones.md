@@ -24,9 +24,9 @@ tags:
 badge: "badges/firstvisit.png"
 related:
   [
-    { title: "Brooklyn Cyclones 2025 2", link: "2025-09-01_bkncyclones2" },
+    { title: "Brooklyn Cyclones 2025 2", link: "2025-09-01_bkcyclones2" },
     { title: "Brooklyn FC", link: "2025-11-09_bkfc_womens" },
-    { title: "Brooklyn Cyclones 2026", link: "2026-06-26_bkncyclones3" },
+    { title: "Brooklyn Cyclones 2026", link: "2026-06-26_bkcyclones3" },
     { title: "New York Mets", link: "2026-05-01_nymets" },
     { title: "New York Mets 2", link: "2026-09-06_nymets2" },
   ]

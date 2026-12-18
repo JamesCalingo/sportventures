@@ -20,8 +20,8 @@ badge: "badges/newteam.png"
 background: "images/2026/1115-centerlogo.jpeg"
 related:
   [
-    { title: "Lehigh Valley Phantoms", link: "2025-10-06_lhvphantoms" },
-    { title: "Lehigh Valley Spirits", link: "2026-12-06_lhvspirits" },
+    { title: "Lehigh Valley Phantoms", link: "2025-10-06_lvphantoms" },
+    { title: "Lehigh Valley Spirits", link: "2026-12-06_lvspirits" },
   ]
 ---
 
@@ -29,7 +29,7 @@ I've spoken about indoor soccer [in the past](2026-03-09_spicecityfc), but for t
 
 The sport's current top league - the Major Arena Soccer League - has been around since 2008 (though other leagues existed before then). Previously, I didn't think I'd be able to see the league up close as the closest team was in Harrisburg, Pennsylvania (some two and a half hours away - though as they're in MASL2 right now due to arena issues, the closest team is in Baltimore); however, on April 9, 2026, the league announced that I wouldn't have to travel so far for a match, as they were expanding into the Lehigh Valley - marking the return of "professional soccer" to the area since [Philadelphia Union](2026-11-07_phlunion) moved their reserve team from Bethlehem to Chester.
 
-About a month or so after the expansion announcement, the team revealed its name and logo: the Lehigh Valley Sprits. I'm guessing this is a nod to the [Lehigh Valley Phantoms](2025-10-06_lhvphantoms) (as both teams share ownership AND a home arena), but the logo also makes me think of Phantom Fireworks (a chain of fireworks stores that I've personally long associated with their locations along the Delaware River in Pennsylvania due to New Jersey's old fireworks laws[^1]). In addition, the team got a special "benefit" that had never happened in MASL history: an expansion draft. For those who don't know, this is a special type of draft where an expansion team (i.e. the Spirits) get to select various players from the league's other teams in order to start building their roster (I've alluded to it in the [PWHL](2025-08-28_nysirens) [posts](2025-08-29_bosfleet&umlhockey), but this is the first time I've seen the "beneficiaries" of one).
+About a month or so after the expansion announcement, the team revealed its name and logo: the Lehigh Valley Sprits. I'm guessing this is a nod to the [Lehigh Valley Phantoms](2025-10-06_lvphantoms) (as both teams share ownership AND a home arena), but the logo also makes me think of Phantom Fireworks (a chain of fireworks stores that I've personally long associated with their locations along the Delaware River in Pennsylvania due to New Jersey's old fireworks laws[^1]). In addition, the team got a special "benefit" that had never happened in MASL history: an expansion draft. For those who don't know, this is a special type of draft where an expansion team (i.e. the Spirits) get to select various players from the league's other teams in order to start building their roster (I've alluded to it in the [PWHL](2025-08-28_nysirens) [posts](2025-08-29_bosfleet&umlhockey), but this is the first time I've seen the "beneficiaries" of one).
 
 Just like the [Trenton Ironhawks](2026-10-25_treironhawks), this date has been on my calendar since it was announced, as it's the team's home debut; unlike the Ironhawks, however, this game marks the Spirits' first ever competitive game (the Ironhawks had two road games before their home opener). Interestingly, it started at the somewhat unusual time of 5 PM on a Saturday, which was nice in that I WOULD .
 

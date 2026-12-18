@@ -15,10 +15,8 @@ tags:
     "Rhode Island",
     "American Hockey League",
     "Bruins",
-    "Boston",
     "Catch-Up",
     "Indoor Sports",
-    "First Visit",
   ]
 badge: 
 ---

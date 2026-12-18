@@ -8,7 +8,6 @@ published: false
 pinned: false
 tags:
   [
-    "Non-Game",
     "Other Content",
     "Cape Cod Baseball League",
     "Futures League",

@@ -3,7 +3,8 @@ display: ""
 title: "Epilogue: A Philly Special"
 subtitle:
 author: "James Calingo"
-date:
+date: 26 July 2025
+publishDate: 23 August 2025
 published: false
 pinned: false
 tags:

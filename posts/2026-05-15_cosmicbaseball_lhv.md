@@ -19,7 +19,7 @@ tags:
   ]
 badge: "badges/newteam.png"
 background: "images/2026/0514-darkness.jpeg"
-related: [{ title: "Lehigh Valley IronPigs", link: "2025-08-11_lhvironpigs" }]
+related: [{ title: "Lehigh Valley IronPigs", link: "2025-08-11_lvironpigs" }]
 ---
 
 _\*If I'm being honest, the "NEW TEAM" badge doesn't really do this justice, but I don't have anything "better"._
@@ -50,7 +50,7 @@ I'll be honest: the initial writing session for this post was difficult because 
 
 Three dates were available to me, but due to a commitment I made the day before the lottery, I opted to choose the Thursday date as that was the one with the least conflict. I decided to buy two tickets (which were around 40 bucks each) just in case I wanted to bring someone along, but due to the game being about an hour away from home on a Thursday night, no one was really available.
 
-Before I continue, I should mention that I'm not going to discuss Coca-Cola Park at length since [I already did that last year](2025-08-11_lhvironpigs), and there haven't exactly been any major changes since then. The big thing think I think you should know is that the stadium is getting a new name in a few years, as it was announced this year that Coca-Cola decided not to renew their naming rights deal (and also the IronPigs led MiLB in attendance again in 2025). However, I do want to discuss something I didn't see last time:
+Before I continue, I should mention that I'm not going to discuss Coca-Cola Park at length since [I already did that last year](2025-08-11_lvironpigs), and there haven't exactly been any major changes since then. The big thing think I think you should know is that the stadium is getting a new name in a few years, as it was announced this year that Coca-Cola decided not to renew their naming rights deal (and also the IronPigs led MiLB in attendance again in 2025). However, I do want to discuss something I didn't see last time:
 
 ### The Upper Deck
 

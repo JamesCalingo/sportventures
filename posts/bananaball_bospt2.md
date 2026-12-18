@@ -3,7 +3,8 @@ display: ""
 title: "Banana Ball Part 2"
 subtitle: 'A discussion on the hardest to get tickets in sports and the "easiest" way to get them.'
 author: "James Calingo"
-date:
+date: 6 July 2025
+publishDate: 23 August 2025
 published: false
 pinned: false
 tags:

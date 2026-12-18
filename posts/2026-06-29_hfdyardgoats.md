@@ -71,6 +71,6 @@ The main store here is right next to the main gates of the stadium (which, again
 
 [^3]: I also saw a t-shirt go OUT OF THE STADIUM and onto the nearby street.
 
-[^4]: The ticket I originally got was part of the same deal I got my [2001 NYPL Ring Night](2026-06-26_bkncyclones3) ticket from.
+[^4]: The ticket I originally got was part of the same deal I got my [2001 NYPL Ring Night](2026-06-26_bkcyclones3) ticket from.
 
 [^5]: The Yard Goats' next home opponent after this game is the Mets' Eastern League affiliate FWIW - though I don't know how many Met fans exist in central Connecticut (I've largely been under the impression that it's mainly Red Sox/Yankees, with Met fans more likely to be near the coast/in [Bridgeport](2026-01-12_bptislanders)). However, I did see like three or four Yankees jerseys and exactly ONE Mets jersey at the game.

@@ -23,7 +23,7 @@ background: "images/2026/0607/homeplateview.jpeg"
 related:
   [
     { title: "Jersey Shore Blueclaws 2025", link: "2025-08-08_jsblueclaws" },
-    { title: "Lehigh Valley IronPigs", link: "2025-08-11_lhvironpigs" },
+    { title: "Lehigh Valley IronPigs", link: "2025-08-11_lvironpigs" },
     { title: "Reading Fightin Phils", link: "2025-08-24_rdgfightinphils" },
     { title: "Jersey Shore BlueClaws 2026", link: "2026-04-08_jsblueclaws2" },
     { title: "2026 All-Star Festivities", link: "2026-07-13_mlballstar2026" },
