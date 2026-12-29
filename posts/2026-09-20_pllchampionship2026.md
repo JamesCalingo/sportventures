@@ -12,7 +12,7 @@ tags:
     "Other Sports",
     "Lacrosse",
     "Major Leagues",
-    "Championship Game",
+    "Special Event",
     "Repeat Visit",
     "Outdoor Sports",
   ]

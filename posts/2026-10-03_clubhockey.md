@@ -16,6 +16,7 @@ tags:
     "Indoor Sports",
     "First Visit",
     "New in 2026",
+    "Special Event"
   ]
 badge: "badges/firstvisit.png"
 background: "/images/2026/1002-gamepuck.jpeg"

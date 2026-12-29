@@ -15,6 +15,7 @@ tags:
     "Repeat Visit",
     "Outdoor Sports",
     "New in 2025",
+    "Special Event"
   ]
 badge: "badges/newteam.png"
 related: [{title: "Staten Island FerryHawks", link: "2025-08-14_siferryhawks"}]

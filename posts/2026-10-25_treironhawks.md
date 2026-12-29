@@ -17,6 +17,7 @@ tags:
     "Islanders",
     "Repeat Visit",
     "New in 2026",
+    "Special Event"
   ]
 badge: "badges/newteam.png"
 background: "images/2026/1024-matchuppuck-tre.jpeg"

@@ -7,7 +7,7 @@ date: 1 November 2026
 publishDate: 1 November 2026
 published: true
 pinned: false
-tags: ["Other Sports", "Outdoor Sports"]
+tags: ["Other Sports", "Outdoor Sports", "New in 2026", "Special Event"]
 badge: ""
 background: "images/2026/1101-marathon.jpeg"
 related: []

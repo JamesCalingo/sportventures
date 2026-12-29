@@ -61,12 +61,9 @@ Historically, Rutgers has DOMINATED the series (at least since 2000 - the furthe
 
 As a side note, I don't know if the Winter Village is happening this year (as I've yet to see any emails about it), but there is one date on which both the men and women are home (and coincidentally, the women are playing Lafayette again). I do NOT currently have plans to attend the games, but the schedule is WAY BETTER: men at noon, women at 5 (i.e. less of an awkward break between games). Of course, that means that if you do intend to go, you lose out on one of the major advantages of how last year was set up...
 
+### MERCH
 
----
-
-There is a distinct possibility that this is my final sporting event for 2026 (despite there being more than three weeks left in the year), as while I do have some other events I'm considering, going to any of them is questionable at best (mainly due to them being fairly far). I did a count last week, and I made it to 76 different sporting events this year (I'm counting the [Rutgers baseball and softball games](2026-03-29_rutgers_batandball) and [Major League Quadball](2026-07-12_mlquadball) as singular events despite them both featuring multiple games, and NOT counting [Jay Wright Night](2026-05-07_thewrightstuff) as that wasn't a game - it was just him talking).
-
-I have some thoughts about the year that was and how I intend on continuing forward with this blog, but I'll save those for later. I will mention that one of those thoughts involves the merchandise sections of these posts, as it's HARD to discuss merchandise for repeat visits to stadiums/teams - though I should mention that this game (and its upcoming men's counterpart) featured a foam "hand making a three-point gesture" giveaway. 
+As a small final note, this game featured a foam "hand making a three-point gesture" giveaway, but other than that, I can't really say there was much at the merchandise stands I was interested in save for a New Era hat which looks very similar to the Rutgers Baseball hats I got several years ago. 
 
 ---
 

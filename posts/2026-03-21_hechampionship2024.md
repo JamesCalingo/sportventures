@@ -14,7 +14,7 @@ tags:
     "College Hockey",
     "Boston",
     "Massachusetts",
-    "Championship Game",
+    "Special Event",
     "Hockey East",
     "Boston College",
     "Boston University",
